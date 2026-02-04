@@ -1,0 +1,122 @@
+.pokemon-page {
+  padding: 100px 20px 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.page-title {
+  font-size: 1.2rem;
+  letter-spacing: 2px;
+  color: #86868b;
+  margin-bottom: 40px;
+}
+
+/* THE FIX: Responsive Grid instead of row */
+.responsive-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+  width: 100%;
+  max-width: 1500px;
+  justify-content: center;
+}
+
+.pagination-bar {
+  margin-top: 60px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.nav-btn {
+  background: none;
+  border: none;
+  color: #0071e3;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* Hover State: Fills the outline with a soft tint */
+.nav-btn:hover:not(:disabled) {
+  background-color: rgba(0, 113, 227, 0.05); /* Very subtle blue tint */
+  border-color: #005bb5;
+  color: #005bb5;
+}
+
+/* Active State: Slight shrink to feel like a real button click */
+.nav-btn:active:not(:disabled) {
+  transform: scale(0.96);
+  background-color: rgba(0, 113, 227, 0.1);
+}
+
+/* Disabled State: Looks "ghosted" out */
+.nav-btn:disabled {
+  border-color: #d2d2d7;
+  color: #d2d2d7;
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.jump-input {
+  width: 200px;
+  padding: 8px;
+  border: 1px solid #d2d2d7;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.no-data {
+  text-align: center;
+  padding: 50px;
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.btn-start {
+  /* Layout */
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  
+  /* Sizing */
+  padding: 12px 32px;
+  min-width: 160px;
+  
+  /* Professional Typography */
+  font-size: 0.95rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  
+  /* Colors - Light Theme */
+  background-color: #ffffff;
+  color: #1d1d1f;
+  border: 1px solid #d2d2d7;
+  border-radius: 980px; /* Perfectly round pill shape */
+  
+  /* Interaction */
+  cursor: pointer;
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Hover State: Subtle darkening without lifting */
+.btn-start:hover {
+  background-color: #f5f5f7;
+  border-color: #86868b;
+  color: #000000;
+}
+
+/* Active State: Slight "pressed" look */
+.btn-start:active {
+  background-color: #e8e8ed;
+  transform: scale(0.98); /* Very tiny compression effect */
+}
+
+/* Focus State: High accessibility */
+.btn-start:focus-visible {
+  outline: 2px solid #0071e3;
+  outline-offset: 2px;
+}
